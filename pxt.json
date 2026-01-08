@@ -1,0 +1,18 @@
+{
+    "name": "pxt-lautstaerke-ereignisse",
+    "version": "0.0.1",
+    "description": "Event-basierte Lautstärke-Steuerung (Mikrofon) ohne Hysterese für den Calliope mini",
+    "license": "MIT",
+    "dependencies": {
+        "core": "*"
+    },
+    "files": [
+        "main.ts"
+    ],
+    "testFiles": [],
+    "public": true,
+    "supportedTargets": [
+        "calliopemini"
+    ],
+    "preferredEditor": "tsprj"
+}
